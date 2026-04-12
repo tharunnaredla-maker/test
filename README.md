@@ -1,230 +1,225 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Tharun Naredla | Product Design Engineer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tharun Naredla | Portfolio</title>
 
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Inter', sans-serif;
-    }
-
+<style>
     body {
-      background: #0a0a0a;
-      color: #fff;
-      line-height: 1.6;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f5f7fa;
+        color: #222;
+        line-height: 1.6;
     }
 
     header {
-      display: flex;
-      justify-content: space-between;
-      padding: 20px 50px;
-      position: fixed;
-      width: 100%;
-      background: rgba(10,10,10,0.8);
-      backdrop-filter: blur(10px);
-      z-index: 1000;
+        background: #0f172a;
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
     }
 
     header h1 {
-      font-size: 18px;
-      font-weight: 600;
+        margin: 0;
+        font-size: 36px;
     }
 
-    nav a {
-      color: #aaa;
-      margin-left: 20px;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-
-    nav a:hover {
-      color: #fff;
+    header p {
+        margin: 8px 0;
+        font-size: 16px;
     }
 
     section {
-      padding: 100px 50px;
-      max-width: 1200px;
-      margin: auto;
-    }
-
-    .hero {
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .hero h2 {
-      font-size: 48px;
-      font-weight: 700;
-    }
-
-    .hero span {
-      color: #888;
-    }
-
-    .hero p {
-      margin-top: 20px;
-      max-width: 600px;
-      color: #aaa;
-    }
-
-    .btn {
-      margin-top: 30px;
-      display: inline-block;
-      padding: 10px 20px;
-      border: 1px solid #fff;
-      text-decoration: none;
-      color: #fff;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: #fff;
-      color: #000;
-    }
-
-    h3 {
-      font-size: 28px;
-      margin-bottom: 20px;
-    }
-
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: #111;
-      border-radius: 10px;
-      overflow: hidden;
-      transition: 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-    }
-
-    .card img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-    }
-
-    .card-content {
-      padding: 15px;
-    }
-
-    .card-content h4 {
-      margin-bottom: 10px;
-    }
-
-    .card-content p {
-      color: #aaa;
-      font-size: 14px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #666;
-    }
-
-    @media(max-width:768px){
-      header {
+        max-width: 1000px;
+        margin: auto;
         padding: 20px;
-      }
-
-      section {
-        padding: 80px 20px;
-      }
-
-      .hero h2 {
-        font-size: 32px;
-      }
+        background: white;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     }
-  </style>
+
+    h2 {
+        color: #0f172a;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 5px;
+    }
+
+    .project {
+        background: #f8fafc;
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .skills span {
+        display: inline-block;
+        background: #e2e8f0;
+        padding: 6px 10px;
+        margin: 5px;
+        border-radius: 6px;
+        font-size: 13px;
+    }
+
+    .contact {
+        text-align: center;
+        padding: 10px;
+    }
+
+    img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .img-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .img-box {
+        flex: 1;
+        min-width: 250px;
+    }
+
+</style>
 </head>
 
 <body>
 
 <header>
-  <h1>Tharun</h1>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <h1>THARUN NAREDLA</h1>
+    <p>Product & Engineering Leader | Electromechanical Systems | AI Hardware</p>
+    <p>📧 naredlatharun@gmail.com | 📞 +91 88972 34230</p>
+    <p>🔗 linkedin.com/in/tharun-naredla</p>
 </header>
 
-<section class="hero">
-  <h2>Hi, I'm Tharun 👋<br>
-    <span>Product Design Engineer</span>
-  </h2>
-  <p>
-    I design and build real-world engineering products — from robotics and automation to mechanical systems and innovative machines.
-  </p>
-  <a href="#projects" class="btn">View Work</a>
-</section>
+<!-- ABOUT -->
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a product-focused engineering leader with over six years of experience building
+        electromechanical systems, consumer products, and AI-based hardware systems.
+        My expertise spans mechanical engineering, mechatronics, and product design.
+    </p>
+    <p>
+        I have worked in automobile engineering, product design, special-purpose machines (SPM),
+        and mechatronics systems. I also have exposure to electronics, firmware component selection,
+        and electrical system integration.
+    </p>
 
-<section id="about">
-  <h3>About Me</h3>
-  <p>
-    I'm a Senior Product Design Engineer at Keystone Robotix, specializing in mechanical design, robotics, and product development.
-    I’ve worked on drones, automation systems, and innovative machines like automated cooking systems.
-  </p>
-</section>
-
-<section id="projects">
-  <h3>Projects</h3>
-
-  <div class="projects">
-
-    <div class="card">
-      <img src="images/project1.jpg" alt="">
-      <div class="card-content">
-        <h4>Mome - Cooking Machine</h4>
-        <p>Automated food cooking system designed for precision and scalability.</p>
-      </div>
+    <!-- PHOTO PLACEHOLDER -->
+    <div class="img-box">
+        <h4>Profile Image</h4>
+        <img src="YOUR_PROFILE_IMAGE.jpg" alt="Profile Photo">
     </div>
-
-    <div class="card">
-      <img src="images/project2.jpg" alt="">
-      <div class="card-content">
-        <h4>Drone Systems</h4>
-        <p>Designed and built modular drones for multiple applications.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="images/project3.jpg" alt="">
-      <div class="card-content">
-        <h4>Water Monitoring System</h4>
-        <p>Real-time water level and quality monitoring solution.</p>
-      </div>
-    </div>
-
-  </div>
 </section>
 
-<section id="contact">
-  <h3>Contact</h3>
-  <p>Email: yourmail@gmail.com</p>
-  <p>LinkedIn: linkedin.com/in/tharun-naredla</p>
+<!-- SKILLS -->
+<section>
+    <h2>Core Expertise</h2>
+    <div class="skills">
+        <span>Mechanical Engineering</span>
+        <span>Mechatronics</span>
+        <span>Automobile Systems</span>
+        <span>SPM Design</span>
+        <span>Electronics Basics</span>
+        <span>Firmware Selection</span>
+        <span>DFM / DFA</span>
+        <span>Product Lifecycle</span>
+        <span>System Architecture</span>
+    </div>
 </section>
 
-<footer>
-  © 2026 Tharun Naredla
-</footer>
+<!-- PROJECT -->
+<section>
+    <h2>Featured Project: MOME AI Cooking Machine</h2>
+
+    <div class="project">
+        <h3>Project Overview</h3>
+        <p>
+            MOME is an AI-based automated cooking machine that performs ingredient dispensing,
+            controlled heating, stirring, and recipe execution automatically.
+        </p>
+
+        <h3>My Role</h3>
+        <p>
+            Product Lead | System Architect | Project Manager
+        </p>
+
+        <h3>Key Contributions</h3>
+        <ul>
+            <li>System architecture design (mechanical + electronics + embedded)</li>
+            <li>Cross-functional team leadership</li>
+            <li>DFMEA and validation</li>
+            <li>Prototype-to-production development</li>
+        </ul>
+
+        <!-- PROJECT IMAGES -->
+        <div class="img-row">
+            <div class="img-box">
+                <h4>Prototype Image 1</h4>
+                <img src="mome_prototype1.jpg" alt="MOME Prototype 1">
+            </div>
+
+            <div class="img-box">
+                <h4>Prototype Image 2</h4>
+                <img src="mome_prototype2.jpg" alt="MOME Prototype 2">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+    <h2>Professional Experience</h2>
+
+    <h3>Keystone Robotix (2024 – Present)</h3>
+    <p>Leading AI-based cooking automation system development.</p>
+
+    <h3>Quainnt Techsoft (2022 – 2024)</h3>
+    <p>Senior Product Design Engineer – manufacturing-ready product development.</p>
+
+    <h3>Quainnt Techsoft (2019 – 2022)</h3>
+    <p>Electromechanical system design and prototyping.</p>
+</section>
+
+<!-- EXPERTISE -->
+<section>
+    <h2>Multidisciplinary Expertise</h2>
+
+    <ul>
+        <li>Automobile Engineering Systems</li>
+        <li>Mechatronics & Special Purpose Machines</li>
+        <li>Basic Electronics & Electrical Systems</li>
+        <li>Firmware Component Selection</li>
+        <li>Event Management & College Fest Organization</li>
+    </ul>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section>
+    <h2>Achievements</h2>
+    <ul>
+        <li>Patent Holder – Automated Cooking Machine</li>
+        <li>Guest Lecturer</li>
+        <li>Hackathon Jury Member</li>
+        <li>Startup Mentor</li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email: naredlatharun@gmail.com</p>
+    <p>Phone: +91 88972 34230</p>
+    <p>LinkedIn: linkedin.com/in/tharun-naredla</p>
+</section>
 
 </body>
 </html>
